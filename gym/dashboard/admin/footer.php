@@ -1,0 +1,1 @@
+<footer class="main">By &copy; 2024 <strong>RagnarokGym | GYM </strong></footer>
