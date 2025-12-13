@@ -41,6 +41,7 @@ Inicio de sesión
 ![Login](https://github.com/user-attachments/assets/bb6a9ca8-cc99-4db7-b248-0384a86db079)
 
 Panel principal
+<img width="1366" height="606" alt="Panel principal" src="https://github.com/user-attachments/assets/cc6dcbd0-9541-473f-8ada-e6c3bce1a120" />
 
 Gestión de clientes
 
