@@ -44,6 +44,10 @@ Panel principal
 <img width="1366" height="606" alt="Panel principal" src="https://github.com/user-attachments/assets/cc6dcbd0-9541-473f-8ada-e6c3bce1a120" />
 
 Gestión de clientes
+<img width="1366" height="681" alt="Gestion 1" src="https://github.com/user-attachments/assets/12326816-1c67-4a65-b326-b8b4d3331683" />
+<img width="1366" height="676" alt="image" src="https://github.com/user-attachments/assets/16377a27-5e1e-4052-9839-814c7ffdcd97" />
+<img width="1366" height="674" alt="image" src="https://github.com/user-attachments/assets/7a8edb16-68a6-470c-9110-60abf08c917d" />
+
 
 Registro de pagos
 
