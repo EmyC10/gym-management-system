@@ -38,7 +38,7 @@ JavaScript
 Capturas del sistema:
 
 Inicio de sesión
-(![Login](https://github.com/user-attachments/assets/bb6a9ca8-cc99-4db7-b248-0384a86db079)
+![Login](https://github.com/user-attachments/assets/bb6a9ca8-cc99-4db7-b248-0384a86db079)
 
 Panel principal
 
