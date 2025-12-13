@@ -1,10 +1,11 @@
 Sistema de Gestión para Gimnasio – Ragnarok Gym
+
 Descripción
 
 Sistema web desarrollado para la gestión administrativa de un gimnasio.
 Permite el control de clientes, membresías, pagos y registros, facilitando la administración diaria mediante un panel centralizado.
 
-El proyecto fue desarrollado como solucion de un problema y proyecto personal, con enfoque en lógica de negocio, persistencia de datos y validación de información.
+El proyecto fue desarrollado como solucion de un problema que se solicito, como proyecto personal freelance, con enfoque en lógica de negocio, persistencia de datos y validación de información.
 
 
 Funcionalidades principales:
@@ -48,41 +49,36 @@ Gestión de clientes
 <img width="1366" height="676" alt="image" src="https://github.com/user-attachments/assets/16377a27-5e1e-4052-9839-814c7ffdcd97" />
 <img width="1366" height="674" alt="image" src="https://github.com/user-attachments/assets/7a8edb16-68a6-470c-9110-60abf08c917d" />
 
-
 Registro de pagos
-
+<img width="1366" height="673" alt="image" src="https://github.com/user-attachments/assets/61b9402b-f062-4167-b27d-c8539112ebb5" />
 
 Requisitos:
 
-Servidor local (XAMPP, WAMP o similar)
+-Servidor local (XAMPP, WAMP o similar)
 
-PHP 8 o superior
+-PHP 8 o superior
 
-MySQL
+-MySQL
 
-Navegador web moderno
-
-Instalación y configuración
-
-Clonar o descargar el repositorio.
-
-Crear una base de datos llamada:
-
-titangym
+-Navegador web moderno
 
 
-Importar el archivo de base de datos ubicado en la carpeta correspondiente:
+Instalación y configuración:
 
+1. Clonar o descargar el repositorio.
+
+2. Crear una base de datos llamada (titangym).
+
+3. Importar el archivo de base de datos ubicado en la carpeta correspondiente:
 titangym.sql
 
+4. Colocar el proyecto dentro del directorio htdocs del servidor local.
 
-Colocar el proyecto dentro del directorio htdocs del servidor local.
+5. Iniciar Apache y MySQL desde el panel de control.
 
-Iniciar Apache y MySQL desde el panel de control.
+6. Acceder al sistema desde el navegador.
 
-Acceder al sistema desde el navegador.
-
-Credenciales de acceso
+7. Credenciales de acceso para el login
 
 Usuario: RagnarokGym
 
